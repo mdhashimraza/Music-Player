@@ -1,0 +1,94 @@
+body {
+  background: linear-gradient(135deg, #1e1f29, #27293d);
+  color: #fff;
+  font-family: "Poppins", sans-serif;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  height: 100vh;
+}
+
+.music-container {
+  background: #2e2f45;
+  border-radius: 20px;
+  padding: 30px;
+  width: 320px;
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.3);
+  text-align: center;
+}
+
+h2 {
+  margin-bottom: 10px;
+}
+
+.song-info h3 {
+  margin: 10px 0 0;
+}
+
+.song-info p {
+  font-size: 14px;
+  color: #ccc;
+}
+
+.controls {
+  margin-top: 20px;
+}
+
+.controls button {
+  background: none;
+  border: none;
+  color: #fff;
+  font-size: 24px;
+  margin: 0 10px;
+  cursor: pointer;
+  transition: 0.2s;
+}
+
+.controls button:hover {
+  color: #1db954;
+}
+
+.progress-container {
+  background: #444;
+  border-radius: 10px;
+  cursor: pointer;
+  margin: 20px 0;
+  height: 6px;
+  width: 100%;
+}
+
+.progress {
+  background: #1db954;
+  height: 100%;
+  width: 0%;
+  border-radius: 10px;
+}
+
+.time {
+  display: flex;
+  justify-content: space-between;
+  font-size: 12px;
+  color: #ccc;
+}
+
+.volume-control {
+  margin-top: 15px;
+}
+
+#playlist {
+  list-style: none;
+  padding: 0;
+  margin-top: 20px;
+  text-align: left;
+}
+
+#playlist li {
+  padding: 8px;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+#playlist li:hover,
+#playlist .active {
+  background: #1db954;
+}
